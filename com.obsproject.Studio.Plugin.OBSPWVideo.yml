@@ -1,7 +1,7 @@
 id: com.obsproject.Studio.Plugin.OBSPWVideo
 runtime: com.obsproject.Studio
 runtime-version: stable
-sdk: org.kde.Sdk//6.8
+sdk: org.freedesktop.Sdk//25.08
 build-extension: true
 separate-locales: false
 build-options:
@@ -19,8 +19,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/hoshinolina/obs-pwvideo.git
-        tag: 0.1.1
-        commit: 05edbfdf94d61752683f6993a535831940a600c5
+        tag: 0.2.2
+        commit: 60824d417b5b75f21065ca1fee6e197fd763057a
         x-checker-data:
           type: git
           is-main-source: true
