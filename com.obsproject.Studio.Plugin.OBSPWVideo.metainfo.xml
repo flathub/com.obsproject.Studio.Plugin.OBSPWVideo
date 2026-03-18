@@ -9,6 +9,9 @@
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-2.0</project_license>
   <releases>
+    <release version="0.2.2" date="2026-03-18"/>
+    <release version="0.2.1" date="2026-03-18"/>
+    <release version="0.2.0" date="2026-03-17"/>
     <release version="0.1.1" date="2026-02-01"/>
     <release version="0.1.0" date="2026-01-31"/>
   </releases>
