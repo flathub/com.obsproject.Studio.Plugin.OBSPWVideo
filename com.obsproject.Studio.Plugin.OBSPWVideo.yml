@@ -19,8 +19,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/hoshinolina/obs-pwvideo.git
-        tag: 0.2.2
-        commit: 60824d417b5b75f21065ca1fee6e197fd763057a
+        tag: 0.2.3
+        commit: b1e62c1bc633ce9a6a196fe2b022dd6400b8073c
         x-checker-data:
           type: git
           is-main-source: true
